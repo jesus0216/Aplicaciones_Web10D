@@ -1,0 +1,76 @@
+/* contenedor raíz: ocupa toda la pantalla y centra el contenido */
+.app-root {
+  min-height: 100vh;          /* altura completa de la ventana */
+  display: flex;
+  align-items: center;         /* centra vertical */
+  justify-content: center;     /* centra horizontal */
+  background: #f3f4f6;        /* color de fondo */
+  padding: 20px;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* marco tipo móvil */
+.mobile-frame {
+  width: 380px;                /* ancho tipo móvil */
+  height: 760px;               /* altura tipo móvil */
+  border-radius: 28px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+  overflow: hidden;
+  background: white;
+  display: flex;
+  flex-direction: column;
+}
+
+/* cabecera del móvil */
+.mobile-header {
+  padding: 14px;
+  border-bottom: 1px solid #eee;
+  text-align: center;
+  background: linear-gradient(90deg,#1e293b,#3b82f6 80%);
+  color: white;
+}
+
+/* contenido dentro del móvil */
+.mobile-body {
+  padding: 12px;
+  overflow: auto;
+  flex: 1;
+}
+
+/* tarjetas */
+.card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 10px;
+  margin-bottom: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.06);
+}
+
+/* formulario */
+.form-card input, .form-card textarea {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 8px;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  box-sizing: border-box;
+}
+.form-card button {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  background: #3b82f6;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+/* post */
+.post-card h3 { margin: 0 0 6px 0; font-size: 16px; }
+.post-card p { margin: 0 0 8px 0; color: #374151; font-size: 14px; }
+
+.row { display: flex; gap: 8px; }
+.row button { flex: 1; padding: 8px; border-radius: 8px; border: none; cursor: pointer; }
+.row button:first-child { background: #10b981; color: white; }
+.row button:last-child { background: #ef4444; color: white; }
